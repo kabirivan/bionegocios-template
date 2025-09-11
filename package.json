@@ -1,0 +1,41 @@
+{
+  "name": "bionegocios-ecuador",
+  "version": "1.0.0",
+  "description": "Sitio web oficial para el registro y desarrollo de bioemprendimientos sostenibles en Ecuador",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "build": "npx tailwindcss -i ./styles.css -o ./dist/styles.min.css --minify",
+    "start": "npx serve . -p 8080",
+    "preview": "npx serve dist -p 8080"
+  },
+  "keywords": [
+    "bionegocios",
+    "sostenibilidad",
+    "Ecuador",
+    "emprendimiento",
+    "biodiversidad",
+    "MAATE",
+    "Heifer",
+    "GEF"
+  ],
+  "author": "Bionegocios Ecuador",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1",
+    "tailwindcss": "^3.3.6"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bionegocios-ecuador/website.git"
+  },
+  "homepage": "https://bionegocios.ec"
+}

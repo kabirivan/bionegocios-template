@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plataforma oficial para el registro y desarrollo de bioemprendimientos sostenibles en Ecuador">
+    <meta name="keywords" content="bionegocios, sostenibilidad, Ecuador, emprendimiento, biodiversidad">
+    <meta property="og:title" content="Bionegocios Ecuador - Desarrollo Sostenible">
+    <meta property="og:description" content="Impulsando bioemprendimientos sostenibles en Ecuador">
+    <meta property="og:image" content="assets/images/hero-bg.jpg">
+    
+    <title>Bionegocios Ecuador - Desarrollo Sostenible</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation - Removido para mockup estático -->
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-inter">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <div class="h-10 w-32 bg-green-600 rounded flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">Bionegocios Ecuador</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#inicio" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Inicio</a>
+                        <a href="#que-es" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">¿Qué es?</a>
+                        <a href="#pilares" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Pilares</a>
+                        <a href="#noticias" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Noticias</a>
+                        <a href="#proyectos" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Proyectos</a>
+                        <a href="#contacto" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Contacto</a>
+                        <a href="#registro" class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors">
+                            <i class="fas fa-user-plus mr-2"></i>Registro
+                        </a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button type="button" class="mobile-menu-button text-gray-700 hover:text-green-600 focus:outline-none focus:text-green-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden mobile-menu hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="#inicio" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Inicio</a>
+                <a href="#que-es" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">¿Qué es?</a>
+                <a href="#pilares" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Pilares</a>
+                <a href="#noticias" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Noticias</a>
+                <a href="#proyectos" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Proyectos</a>
+                <a href="#contacto" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Contacto</a>
+                <a href="#registro" class="block px-3 py-2 text-base font-medium bg-green-600 text-white rounded-lg mx-3 text-center">
+                    <i class="fas fa-user-plus mr-2"></i>Registro
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-green-600 via-green-700 to-blue-800"></div>
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
+                Impulsando el desarrollo de <span class="text-green-400">bioemprendimientos</span> sostenibles en Ecuador
+            </h1>
+            <p class="text-xl sm:text-2xl mb-8 text-gray-200">
+                Construyendo condiciones básicas para el desarrollo de bionegocios que aprovechen responsablemente la biodiversidad ecuatoriana
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#registro" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-lg">
+                    <i class="fas fa-clipboard-list mr-2"></i>Ir al Registro Nacional de Actividades
+                </a>
+                <a href="#que-es" class="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 rounded-lg text-lg font-semibold">
+                    <i class="fas fa-info-circle mr-2"></i>Conoce más
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2">
+            <i class="fas fa-chevron-down text-white text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- ¿Qué es Bionegocios Ecuador? -->
+    <section id="que-es" class="py-20 bg-gray-50 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-serif text-4xl font-bold text-gray-900 mb-6">¿Qué es Bionegocios Ecuador?</h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Bionegocios Ecuador es una iniciativa del Ministerio del Ambiente, Agua y Transición Ecológica (MAATE) 
+                        en alianza con Heifer Ecuador y financiada por el Fondo para el Medio Ambiente Mundial (GEF). 
+                        Nuestro objetivo es construir las condiciones básicas necesarias para el desarrollo de bionegocios 
+                        que aprovechen de manera sostenible la rica biodiversidad del Ecuador.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-8">
+                        A través de intervenciones demostrativas, capacitación especializada y acceso a mercados, 
+                        impulsamos emprendimientos que generan valor económico mientras protegen nuestro patrimonio natural.
+                    </p>
+                    <a href="#registro" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                        <i class="fas fa-rocket mr-2"></i>Únete al ecosistema
+                    </a>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+                        <div class="text-3xl font-bold text-green-600 mb-2">4</div>
+                        <div class="text-sm text-gray-600">Empresas en intervenciones demostrativas</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+                        <div class="text-3xl font-bold text-blue-600 mb-2">3</div>
+                        <div class="text-sm text-gray-600">Componentes de desarrollo</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+                        <div class="text-3xl font-bold text-yellow-600 mb-2">12</div>
+                        <div class="text-sm text-gray-600">Provincias beneficiadas</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+                        <div class="text-3xl font-bold text-purple-600 mb-2">500+</div>
+                        <div class="text-sm text-gray-600">Especies de biodiversidad catalogadas</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilares Estratégicos -->
+    <section id="pilares" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-gray-900 mb-4">Pilares Estratégicos</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Nuestro enfoque se basa en tres pilares fundamentales que garantizan el éxito y la sostenibilidad de los bioemprendimientos
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 rounded-xl bg-green-50 hover:bg-green-100">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-leaf text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-gray-900 mb-4">Sostenibilidad</h3>
+                    <p class="text-gray-700">
+                        Uso responsable de la biodiversidad nativa ecuatoriana, garantizando que las actividades productivas 
+                        contribuyan a la conservación del medio ambiente.
+                    </p>
+                </div>
+                <div class="text-center p-8 rounded-xl bg-blue-50 hover:bg-blue-100">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-lightbulb text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-gray-900 mb-4">Innovación</h3>
+                    <p class="text-gray-700">
+                        Desarrollo de nuevas tecnologías y procesos productivos que maximicen el valor agregado 
+                        de los recursos naturales de manera eficiente y sostenible.
+                    </p>
+                </div>
+                <div class="text-center p-8 rounded-xl bg-yellow-50 hover:bg-yellow-100">
+                    <div class="w-16 h-16 bg-yellow-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-gray-900 mb-4">Mercados</h3>
+                    <p class="text-gray-700">
+                        Acceso a mercados nacionales e internacionales, conectando productores con consumidores 
+                        conscientes que valoran la sostenibilidad y la calidad.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Noticias y Eventos Destacados -->
+    <section id="noticias" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-gray-900 mb-4">Noticias y Eventos Destacados</h2>
+                <p class="text-xl text-gray-600">Mantente informado sobre las últimas novedades del ecosistema de bionegocios</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl">
+                    <div class="aspect-video bg-green-100 flex items-center justify-center"><span class="text-green-600 font-semibold">Noticia 1</span></div>
+                    <div class="p-6">
+                        <span class="inline-block bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-3">Noticia</span>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-2 line-clamp-2">Actualización del Acuerdo Ministerial de especies nativas</h3>
+                        <p class="text-sm text-gray-500 mb-3">15 de Diciembre, 2024</p>
+                        <p class="text-gray-700 text-sm mb-4 line-clamp-3">Nuevas disposiciones para el aprovechamiento sostenible de especies nativas en actividades productivas...</p>
+                        <a href="#" class="text-green-600 hover:text-green-700 font-semibold text-sm">Leer más <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl">
+                    <div class="aspect-video bg-blue-100 flex items-center justify-center"><span class="text-blue-600 font-semibold">Evento 1</span></div>
+                    <div class="p-6">
+                        <span class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-3">Evento</span>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-2 line-clamp-2">Convocatoria para nuevos bioemprendimientos 2025</h3>
+                        <p class="text-sm text-gray-500 mb-3">10 de Diciembre, 2024</p>
+                        <p class="text-gray-700 text-sm mb-4 line-clamp-3">Abre la convocatoria para emprendedores interesados en desarrollar bionegocios sostenibles...</p>
+                        <a href="#" class="text-green-600 hover:text-green-700 font-semibold text-sm">Leer más <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl">
+                    <div class="aspect-video bg-purple-100 flex items-center justify-center"><span class="text-purple-600 font-semibold">Feria 1</span></div>
+                    <div class="p-6">
+                        <span class="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-3">Evento</span>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-2 line-clamp-2">Feria de Bionegocios Amazónicos</h3>
+                        <p class="text-sm text-gray-500 mb-3">5 de Diciembre, 2024</p>
+                        <p class="text-gray-700 text-sm mb-4 line-clamp-3">Gran exposición de productos y servicios de la Amazonía ecuatoriana en Quito...</p>
+                        <a href="#" class="text-green-600 hover:text-green-700 font-semibold text-sm">Leer más <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl">
+                    <div class="aspect-video bg-orange-100 flex items-center justify-center"><span class="text-orange-600 font-semibold">Capacitación 1</span></div>
+                    <div class="p-6">
+                        <span class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-3">Capacitación</span>
+                        <h3 class="font-semibold text-lg text-gray-900 mb-2 line-clamp-2">Capacitación en certificación orgánica</h3>
+                        <p class="text-sm text-gray-500 mb-3">1 de Diciembre, 2024</p>
+                        <p class="text-gray-700 text-sm mb-4 line-clamp-3">Taller gratuito sobre procesos de certificación orgánica para productos agrícolas...</p>
+                        <a href="#" class="text-green-600 hover:text-green-700 font-semibold text-sm">Leer más <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Destacados -->
+    <section id="proyectos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-gray-900 mb-4">Proyectos Destacados</h2>
+                <p class="text-xl text-gray-600">Conoce algunos de los bioemprendimientos que están transformando el Ecuador</p>
+            </div>
+            <div class="relative">
+                <div class="overflow-hidden">
+                    <div class="flex space-x-8 transition-transform duration-500 ease-in-out" id="proyectos-carousel">
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl">
+                                <div class="aspect-video bg-amber-200 flex items-center justify-center"><span class="text-amber-800 font-semibold">Proyecto Cacao</span></div>
+                                <div class="p-6">
+                                    <div class="flex items-center mb-3">
+                                        <div class="w-8 h-8 bg-amber-600 rounded-full mr-3 flex items-center justify-center">
+                                            <span class="text-white text-xs font-bold">C</span>
+                                        </div>
+                                        <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Agricultura Sostenible</span>
+                                    </div>
+                                    <h3 class="font-semibold text-xl text-gray-900 mb-2">Producción Sostenible de Cacao Fino de Aroma</h3>
+                                    <p class="text-gray-700 mb-4 line-clamp-2">Desarrollo de cadenas de valor sostenibles para cacao fino de aroma en la región amazónica, con certificación orgánica y comercio justo.</p>
+                                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                                        <i class="fas fa-map-marker-alt mr-2"></i>
+                                        <span>Napo, Orellana, Sucumbíos</span>
+                                    </div>
+                                    <a href="#" class="text-green-600 hover:text-green-700 font-semibold">Ver más detalles <i class="fas fa-arrow-right ml-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl">
+                                <div class="aspect-video bg-green-200 flex items-center justify-center"><span class="text-green-800 font-semibold">Ecoturismo</span></div>
+                                <div class="p-6">
+                                    <div class="flex items-center mb-3">
+                                        <div class="w-8 h-8 bg-green-600 rounded-full mr-3 flex items-center justify-center">
+                                            <span class="text-white text-xs font-bold">E</span>
+                                        </div>
+                                        <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Ecoturismo</span>
+                                    </div>
+                                    <h3 class="font-semibold text-xl text-gray-900 mb-2">Ecoturismo Comunitario en la Amazonía</h3>
+                                    <p class="text-gray-700 mb-4 line-clamp-2">Iniciativa comunitaria que combina conservación de la biodiversidad con turismo responsable en la selva amazónica.</p>
+                                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                                        <i class="fas fa-map-marker-alt mr-2"></i>
+                                        <span>Pastaza, Morona Santiago</span>
+                                    </div>
+                                    <a href="#" class="text-green-600 hover:text-green-700 font-semibold">Ver más detalles <i class="fas fa-arrow-right ml-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl">
+                                <div class="aspect-video bg-purple-200 flex items-center justify-center"><span class="text-purple-800 font-semibold">Proyecto Uvilla</span></div>
+                                <div class="p-6">
+                                    <div class="flex items-center mb-3">
+                                        <div class="w-8 h-8 bg-purple-600 rounded-full mr-3 flex items-center justify-center">
+                                            <span class="text-white text-xs font-bold">U</span>
+                                        </div>
+                                        <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Productos Forestales</span>
+                                    </div>
+                                    <h3 class="font-semibold text-xl text-gray-900 mb-2">Productos Derivados de la Uvilla</h3>
+                                    <p class="text-gray-700 mb-4 line-clamp-2">Desarrollo de productos alimenticios y cosméticos a partir de la uvilla, fruto nativo de los Andes ecuatorianos.</p>
+                                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                                        <i class="fas fa-map-marker-alt mr-2"></i>
+                                        <span>Pichincha, Cotopaxi</span>
+                                    </div>
+                                    <a href="#" class="text-green-600 hover:text-green-700 font-semibold">Ver más detalles <i class="fas fa-arrow-right ml-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-3 rounded-full shadow-lg transition-all duration-300" id="prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-3 rounded-full shadow-lg transition-all duration-300" id="next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Actividades -->
+    <section id="galeria" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-gray-900 mb-4">Galería de Actividades</h2>
+                <p class="text-xl text-gray-600">Momentos destacados de nuestro trabajo con emprendedores y comunidades</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="aspect-square bg-green-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Taller de capacitación en técnicas de cultivo sostenible')"><span class="text-green-600 font-semibold">Galería 1</span></div>
+                <div class="aspect-square bg-blue-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Feria de productos orgánicos en Quito')"><span class="text-blue-600 font-semibold">Galería 2</span></div>
+                <div class="aspect-square bg-orange-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Visita técnica a emprendimiento de cacao')"><span class="text-orange-600 font-semibold">Galería 3</span></div>
+                <div class="aspect-square bg-purple-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Entrega de certificaciones de sostenibilidad')"><span class="text-purple-600 font-semibold">Galería 4</span></div>
+                <div class="aspect-square bg-teal-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Seminario internacional de bionegocios')"><span class="text-teal-600 font-semibold">Galería 5</span></div>
+                <div class="aspect-square bg-indigo-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Trabajo de campo en la Amazonía')"><span class="text-indigo-600 font-semibold">Galería 6</span></div>
+                <div class="aspect-square bg-pink-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Presentación de resultados del proyecto')"><span class="text-pink-600 font-semibold">Galería 7</span></div>
+                <div class="aspect-square bg-lime-100 rounded-lg cursor-pointer hover:scale-105 flex items-center justify-center" onclick="openModal('#', 'Reunión con autoridades locales')"><span class="text-lime-600 font-semibold">Galería 8</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Final -->
+    <section id="registro" class="py-20 bg-gradient-to-r from-green-800 via-green-700 to-green-900 relative">
+        <div class="absolute inset-0 bg-black/60"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center text-white px-4 sm:px-6 lg:px-8">
+            <h2 class="font-serif text-4xl sm:text-5xl font-bold mb-6">
+                ¿Tienes un bioemprendimiento? ¡Regístralo ahora!
+            </h2>
+            <p class="text-xl sm:text-2xl mb-8 text-gray-200">
+                El Registro Nacional de Actividades te conecta con financiamiento, capacitación y mercados
+            </p>
+            <div class="grid md:grid-cols-2 gap-6 mb-10">
+                <div class="flex items-center text-left">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span>Acceso a líneas de crédito especializadas</span>
+                </div>
+                <div class="flex items-center text-left">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span>Capacitación técnica gratuita</span>
+                </div>
+                <div class="flex items-center text-left">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span>Certificación de sostenibilidad</span>
+                </div>
+                <div class="flex items-center text-left">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span>Conexión con mercados internacionales</span>
+                </div>
+            </div>
+            <a href="#" class="inline-flex items-center bg-green-600 hover:bg-green-700 text-white px-10 py-5 rounded-lg text-xl font-bold shadow-2xl">
+                <i class="fas fa-rocket mr-3"></i>Registra tu actividad ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- Aliados Estratégicos -->
+    <section id="aliados" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-gray-900 mb-4">Aliados Estratégicos</h2>
+                <p class="text-xl text-gray-600">Trabajamos junto a instituciones líderes para impulsar el desarrollo sostenible</p>
+            </div>
+            <div class="relative overflow-hidden">
+                <div class="flex space-x-12" id="aliados-carousel">
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-green-600 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">MAATE</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-blue-600 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">HEIFER</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-green-500 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">GEF</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-orange-600 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">CAF</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-purple-600 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">PRODUCCIÓN</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-orange-500 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">INIAP</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-gray-600 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">UNIVERSIDADES</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 flex items-center justify-center w-48 h-24">
+                        <div class="h-16 w-32 bg-blue-gray-600 rounded flex items-center justify-center opacity-60 hover:opacity-100">
+                            <span class="text-white font-bold text-xs">ONGs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-1">
+                    <div class="h-12 w-40 bg-gray-800 rounded flex items-center justify-center mb-4">
+                        <span class="text-white font-bold text-sm">Bionegocios Ecuador</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        Impulsando el desarrollo de bioemprendimientos sostenibles en Ecuador a través de la conservación y uso responsable de la biodiversidad.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#registro" class="text-gray-300 hover:text-white transition-colors">Registro Nacional</a></li>
+                        <li><a href="#noticias" class="text-gray-300 hover:text-white transition-colors">Noticias</a></li>
+                        <li><a href="#proyectos" class="text-gray-300 hover:text-white transition-colors">Proyectos</a></li>
+                        <li><a href="#galeria" class="text-gray-300 hover:text-white transition-colors">Galería</a></li>
+                        <li><a href="#contacto" class="text-gray-300 hover:text-white transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Recursos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Guías Descargables</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Normativas</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Sistema de Biodiversidad</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Capacitaciones</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Financiamiento</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Contacto</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-green-400 mt-1 mr-3"></i>
+                            <div>
+                                <p class="text-gray-300">Av. Amazonas 300 y Av. Atahualpa</p>
+                                <p class="text-gray-300">Quito, Ecuador</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-green-400 mr-3"></i>
+                            <p class="text-gray-300">+593 2 398-7600</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-green-400 mr-3"></i>
+                            <p class="text-gray-300">info@bionegocios.ec</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-6">
+                        <p class="text-gray-400 text-sm">&copy; 2024 Bionegocios Ecuador. Todos los derechos reservados.</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Política de Privacidad</a>
+                            <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Términos de Uso</a>
+                        </div>
+                    </div>
+                    <div class="mt-4 md:mt-0">
+                        <p class="text-gray-400 text-sm">Desarrollado con <i class="fas fa-heart text-red-500"></i> para Ecuador</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para galería -->
+    <div id="gallery-modal" class="fixed inset-0 bg-black/80 z-50 hidden flex items-center justify-center p-4">
+        <div class="relative max-w-4xl max-h-full">
+            <button onclick="closeModal()" class="absolute -top-12 right-0 text-white hover:text-gray-300 text-2xl">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="modal-image" src="" alt="" class="max-w-full max-h-full rounded-lg">
+            <div class="absolute bottom-4 left-4 text-white">
+                <p id="modal-caption" class="text-lg font-semibold"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to top button -->
+    <button id="scroll-top" class="fixed bottom-8 right-8 bg-green-600 hover:bg-green-700 text-white p-3 rounded-full shadow-lg opacity-0 invisible">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Placeholders - Bionegocios Ecuador</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .placeholder {
+            margin: 20px;
+            display: inline-block;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .placeholder img {
+            display: block;
+        }
+        .info {
+            background: white;
+            padding: 10px;
+            font-size: 12px;
+            color: #666;
+        }
+        .download-btn {
+            background: #007A33;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Generador de Imágenes Placeholder para Bionegocios Ecuador</h1>
+    <p>Haz clic en "Descargar" para guardar cada imagen placeholder.</p>
+
+    <!-- Logo Principal -->
+    <div class="placeholder">
+        <canvas id="logo" width="200" height="60"></canvas>
+        <div class="info">Logo Bionegocios Ecuador (200x60)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo', 'logo-bionegocios.png')">Descargar</button>
+    </div>
+
+    <!-- Hero Background -->
+    <div class="placeholder">
+        <canvas id="hero-bg" width="1920" height="1080"></canvas>
+        <div class="info">Hero Background (1920x1080)</div>
+        <button class="download-btn" onclick="downloadCanvas('hero-bg', 'hero-bg.jpg')">Descargar</button>
+    </div>
+
+    <!-- Noticias -->
+    <div class="placeholder">
+        <canvas id="noticia-1" width="400" height="225"></canvas>
+        <div class="info">Noticia 1 (400x225)</div>
+        <button class="download-btn" onclick="downloadCanvas('noticia-1', 'noticia-1.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="evento-1" width="400" height="225"></canvas>
+        <div class="info">Evento 1 (400x225)</div>
+        <button class="download-btn" onclick="downloadCanvas('evento-1', 'evento-1.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="feria-1" width="400" height="225"></canvas>
+        <div class="info">Feria 1 (400x225)</div>
+        <button class="download-btn" onclick="downloadCanvas('feria-1', 'feria-1.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="capacitacion-1" width="400" height="225"></canvas>
+        <div class="info">Capacitación 1 (400x225)</div>
+        <button class="download-btn" onclick="downloadCanvas('capacitacion-1', 'capacitacion-1.jpg')">Descargar</button>
+    </div>
+
+    <!-- Proyectos -->
+    <div class="placeholder">
+        <canvas id="proyecto-cacao" width="400" height="225"></canvas>
+        <div class="info">Proyecto Cacao (400x225)</div>
+        <button class="download-btn" onclick="downloadCanvas('proyecto-cacao', 'proyecto-cacao.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="proyecto-ecoturismo" width="400" height="225"></canvas>
+        <div class="info">Proyecto Ecoturismo (400x225)</div>
+        <button class="download-btn" onclick="downloadCanvas('proyecto-ecoturismo', 'proyecto-ecoturismo.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="proyecto-uvilla" width="400" height="225"></canvas>
+        <div class="info">Proyecto Uvilla (400x225)</div>
+        <button class="download-btn" onclick="downloadCanvas('proyecto-uvilla', 'proyecto-uvilla.jpg')">Descargar</button>
+    </div>
+
+    <!-- Galería -->
+    <div class="placeholder">
+        <canvas id="galeria-1" width="300" height="300"></canvas>
+        <div class="info">Galería 1 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-1', 'galeria-1.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="galeria-2" width="300" height="300"></canvas>
+        <div class="info">Galería 2 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-2', 'galeria-2.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="galeria-3" width="300" height="300"></canvas>
+        <div class="info">Galería 3 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-3', 'galeria-3.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="galeria-4" width="300" height="300"></canvas>
+        <div class="info">Galería 4 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-4', 'galeria-4.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="galeria-5" width="300" height="300"></canvas>
+        <div class="info">Galería 5 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-5', 'galeria-5.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="galeria-6" width="300" height="300"></canvas>
+        <div class="info">Galería 6 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-6', 'galeria-6.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="galeria-7" width="300" height="300"></canvas>
+        <div class="info">Galería 7 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-7', 'galeria-7.jpg')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="galeria-8" width="300" height="300"></canvas>
+        <div class="info">Galería 8 (300x300)</div>
+        <button class="download-btn" onclick="downloadCanvas('galeria-8', 'galeria-8.jpg')">Descargar</button>
+    </div>
+
+    <!-- CTA Background -->
+    <div class="placeholder">
+        <canvas id="cta-bg" width="1920" height="600"></canvas>
+        <div class="info">CTA Background (1920x600)</div>
+        <button class="download-btn" onclick="downloadCanvas('cta-bg', 'cta-bg.jpg')">Descargar</button>
+    </div>
+
+    <!-- Logos Aliados -->
+    <div class="placeholder">
+        <canvas id="logo-maate" width="200" height="80"></canvas>
+        <div class="info">Logo MAATE (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-maate', 'logo-maate.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-heifer" width="200" height="80"></canvas>
+        <div class="info">Logo Heifer (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-heifer', 'logo-heifer.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-gef" width="200" height="80"></canvas>
+        <div class="info">Logo GEF (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-gef', 'logo-gef.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-caf" width="200" height="80"></canvas>
+        <div class="info">Logo CAF (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-caf', 'logo-caf.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-produccion" width="200" height="80"></canvas>
+        <div class="info">Logo Producción (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-produccion', 'logo-produccion.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-iniap" width="200" height="80"></canvas>
+        <div class="info">Logo INIAP (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-iniap', 'logo-iniap.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-universidad" width="200" height="80"></canvas>
+        <div class="info">Logo Universidad (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-universidad', 'logo-universidad.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-ong" width="200" height="80"></canvas>
+        <div class="info">Logo ONG (200x80)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-ong', 'logo-ong.png')">Descargar</button>
+    </div>
+
+    <div class="placeholder">
+        <canvas id="logo-bionegocios-white" width="200" height="60"></canvas>
+        <div class="info">Logo Bionegocios White (200x60)</div>
+        <button class="download-btn" onclick="downloadCanvas('logo-bionegocios-white', 'logo-bionegocios-white.png')">Descargar</button>
+    </div>
+
+    <script>
+        // Función para crear gradientes
+        function createGradient(ctx, x1, y1, x2, y2, colors) {
+            const gradient = ctx.createLinearGradient(x1, y1, x2, y2);
+            colors.forEach((color, index) => {
+                gradient.addColorStop(index / (colors.length - 1), color);
+            });
+            return gradient;
+        }
+
+        // Función para crear texto centrado
+        function drawCenteredText(ctx, text, x, y, font, color) {
+            ctx.font = font;
+            ctx.fillStyle = color;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(text, x, y);
+        }
+
+        // Función para crear rectángulo redondeado
+        function drawRoundedRect(ctx, x, y, width, height, radius) {
+            ctx.beginPath();
+            ctx.moveTo(x + radius, y);
+            ctx.lineTo(x + width - radius, y);
+            ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+            ctx.lineTo(x + width, y + height - radius);
+            ctx.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+            ctx.lineTo(x + radius, y + height);
+            ctx.quadraticCurveTo(x, y + height, x, y + height - radius);
+            ctx.lineTo(x, y + radius);
+            ctx.quadraticCurveTo(x, y, x + radius, y);
+            ctx.closePath();
+        }
+
+        // Logo Principal
+        function drawLogo() {
+            const canvas = document.getElementById('logo');
+            const ctx = canvas.getContext('2d');
+            
+            // Fondo verde
+            ctx.fillStyle = '#007A33';
+            drawRoundedRect(ctx, 0, 0, 200, 60, 8);
+            ctx.fill();
+            
+            // Texto
+            drawCenteredText(ctx, 'Bionegocios Ecuador', 100, 30, 'bold 16px Arial', 'white');
+        }
+
+        // Hero Background
+        function drawHeroBg() {
+            const canvas = document.getElementById('hero-bg');
+            const ctx = canvas.getContext('2d');
+            
+            // Gradiente de fondo
+            const gradient = createGradient(ctx, 0, 0, 0, 1080, ['#4CAF50', '#007A33', '#00558C']);
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 1920, 1080);
+            
+            // Elementos decorativos
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.1)';
+            for (let i = 0; i < 50; i++) {
+                const x = Math.random() * 1920;
+                const y = Math.random() * 1080;
+                const size = Math.random() * 20 + 10;
+                ctx.beginPath();
+                ctx.arc(x, y, size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        // Noticias
+        function drawNoticia1() {
+            const canvas = document.getElementById('noticia-1');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#E8F5E8';
+            ctx.fillRect(0, 0, 400, 225);
+            
+            ctx.fillStyle = '#007A33';
+            ctx.fillRect(0, 0, 400, 50);
+            
+            drawCenteredText(ctx, 'ACUERDO MINISTERIAL', 200, 25, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'Actualización de especies nativas', 200, 112, '16px Arial', '#333');
+        }
+
+        function drawEvento1() {
+            const canvas = document.getElementById('evento-1');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#E3F2FD';
+            ctx.fillRect(0, 0, 400, 225);
+            
+            ctx.fillStyle = '#1976D2';
+            ctx.fillRect(0, 0, 400, 50);
+            
+            drawCenteredText(ctx, 'CONVOCATORIA 2025', 200, 25, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'Nuevos bioemprendimientos', 200, 112, '16px Arial', '#333');
+        }
+
+        function drawFeria1() {
+            const canvas = document.getElementById('feria-1');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#F3E5F5';
+            ctx.fillRect(0, 0, 400, 225);
+            
+            ctx.fillStyle = '#7B1FA2';
+            ctx.fillRect(0, 0, 400, 50);
+            
+            drawCenteredText(ctx, 'FERIA AMAZÓNICA', 200, 25, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'Productos de la Amazonía', 200, 112, '16px Arial', '#333');
+        }
+
+        function drawCapacitacion1() {
+            const canvas = document.getElementById('capacitacion-1');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#FFF3E0';
+            ctx.fillRect(0, 0, 400, 225);
+            
+            ctx.fillStyle = '#F57C00';
+            ctx.fillRect(0, 0, 400, 50);
+            
+            drawCenteredText(ctx, 'CAPACITACIÓN', 200, 25, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'Certificación orgánica', 200, 112, '16px Arial', '#333');
+        }
+
+        // Proyectos
+        function drawProyectoCacao() {
+            const canvas = document.getElementById('proyecto-cacao');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#8D6E63';
+            ctx.fillRect(0, 0, 400, 225);
+            
+            ctx.fillStyle = '#D4A574';
+            ctx.fillRect(0, 0, 400, 50);
+            
+            drawCenteredText(ctx, 'CACAO FINO DE AROMA', 200, 25, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'Producción sostenible', 200, 112, '16px Arial', 'white');
+        }
+
+        function drawProyectoEcoturismo() {
+            const canvas = document.getElementById('proyecto-ecoturismo');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#2E7D32';
+            ctx.fillRect(0, 0, 400, 225);
+            
+            ctx.fillStyle = '#4CAF50';
+            ctx.fillRect(0, 0, 400, 50);
+            
+            drawCenteredText(ctx, 'ECOTURISMO COMUNITARIO', 200, 25, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'Amazonía ecuatoriana', 200, 112, '16px Arial', 'white');
+        }
+
+        function drawProyectoUvilla() {
+            const canvas = document.getElementById('proyecto-uvilla');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#6A1B9A';
+            ctx.fillRect(0, 0, 400, 225);
+            
+            ctx.fillStyle = '#9C27B0';
+            ctx.fillRect(0, 0, 400, 50);
+            
+            drawCenteredText(ctx, 'PRODUCTOS DE UVILLA', 200, 25, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'Fruto andino', 200, 112, '16px Arial', 'white');
+        }
+
+        // Galería
+        function drawGaleria1() {
+            const canvas = document.getElementById('galeria-1');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#E8F5E8';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Taller de Capacitación', 150, 150, 'bold 16px Arial', '#007A33');
+        }
+
+        function drawGaleria2() {
+            const canvas = document.getElementById('galeria-2');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#E3F2FD';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Feria de Productos', 150, 150, 'bold 16px Arial', '#1976D2');
+        }
+
+        function drawGaleria3() {
+            const canvas = document.getElementById('galeria-3');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#FFF3E0';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Visita Técnica', 150, 150, 'bold 16px Arial', '#F57C00');
+        }
+
+        function drawGaleria4() {
+            const canvas = document.getElementById('galeria-4');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#F3E5F5';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Certificaciones', 150, 150, 'bold 16px Arial', '#7B1FA2');
+        }
+
+        function drawGaleria5() {
+            const canvas = document.getElementById('galeria-5');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#E0F2F1';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Seminario Internacional', 150, 150, 'bold 16px Arial', '#00695C');
+        }
+
+        function drawGaleria6() {
+            const canvas = document.getElementById('galeria-6');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#E8EAF6';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Trabajo de Campo', 150, 150, 'bold 16px Arial', '#3F51B5');
+        }
+
+        function drawGaleria7() {
+            const canvas = document.getElementById('galeria-7');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#FCE4EC';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Presentación', 150, 150, 'bold 16px Arial', '#C2185B');
+        }
+
+        function drawGaleria8() {
+            const canvas = document.getElementById('galeria-8');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#F1F8E9';
+            ctx.fillRect(0, 0, 300, 300);
+            
+            drawCenteredText(ctx, 'Reunión Institucional', 150, 150, 'bold 16px Arial', '#558B2F');
+        }
+
+        // CTA Background
+        function drawCtaBg() {
+            const canvas = document.getElementById('cta-bg');
+            const ctx = canvas.getContext('2d');
+            
+            const gradient = createGradient(ctx, 0, 0, 0, 600, ['#2E7D32', '#1B5E20', '#0D4A0D']);
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 1920, 600);
+            
+            // Elementos decorativos
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.1)';
+            for (let i = 0; i < 30; i++) {
+                const x = Math.random() * 1920;
+                const y = Math.random() * 600;
+                const size = Math.random() * 15 + 5;
+                ctx.beginPath();
+                ctx.arc(x, y, size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        // Logos Aliados
+        function drawLogoMaate() {
+            const canvas = document.getElementById('logo-maate');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#007A33';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'MAATE', 100, 40, 'bold 20px Arial', 'white');
+        }
+
+        function drawLogoHeifer() {
+            const canvas = document.getElementById('logo-heifer');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#1976D2';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'HEIFER ECUADOR', 100, 40, 'bold 16px Arial', 'white');
+        }
+
+        function drawLogoGef() {
+            const canvas = document.getElementById('logo-gef');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#4CAF50';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'GEF', 100, 40, 'bold 24px Arial', 'white');
+        }
+
+        function drawLogoCaf() {
+            const canvas = document.getElementById('logo-caf');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#FF9800';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'CAF', 100, 40, 'bold 24px Arial', 'white');
+        }
+
+        function drawLogoProduccion() {
+            const canvas = document.getElementById('logo-produccion');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#9C27B0';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'MINISTERIO', 100, 30, 'bold 14px Arial', 'white');
+            drawCenteredText(ctx, 'PRODUCCIÓN', 100, 50, 'bold 14px Arial', 'white');
+        }
+
+        function drawLogoIniap() {
+            const canvas = document.getElementById('logo-iniap');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#F57C00';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'INIAP', 100, 40, 'bold 20px Arial', 'white');
+        }
+
+        function drawLogoUniversidad() {
+            const canvas = document.getElementById('logo-universidad');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#795548';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'UNIVERSIDADES', 100, 40, 'bold 14px Arial', 'white');
+        }
+
+        function drawLogoOng() {
+            const canvas = document.getElementById('logo-ong');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#607D8B';
+            ctx.fillRect(0, 0, 200, 80);
+            
+            drawCenteredText(ctx, 'ONGs AMBIENTALES', 100, 40, 'bold 12px Arial', 'white');
+        }
+
+        function drawLogoBionegociosWhite() {
+            const canvas = document.getElementById('logo-bionegocios-white');
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = '#333';
+            ctx.fillRect(0, 0, 200, 60);
+            
+            drawCenteredText(ctx, 'Bionegocios Ecuador', 100, 30, 'bold 16px Arial', 'white');
+        }
+
+        // Función para descargar canvas
+        function downloadCanvas(canvasId, filename) {
+            const canvas = document.getElementById(canvasId);
+            const link = document.createElement('a');
+            link.download = filename;
+            link.href = canvas.toDataURL();
+            link.click();
+        }
+
+        // Dibujar todas las imágenes al cargar
+        window.onload = function() {
+            drawLogo();
+            drawHeroBg();
+            drawNoticia1();
+            drawEvento1();
+            drawFeria1();
+            drawCapacitacion1();
+            drawProyectoCacao();
+            drawProyectoEcoturismo();
+            drawProyectoUvilla();
+            drawGaleria1();
+            drawGaleria2();
+            drawGaleria3();
+            drawGaleria4();
+            drawGaleria5();
+            drawGaleria6();
+            drawGaleria7();
+            drawGaleria8();
+            drawCtaBg();
+            drawLogoMaate();
+            drawLogoHeifer();
+            drawLogoGef();
+            drawLogoCaf();
+            drawLogoProduccion();
+            drawLogoIniap();
+            drawLogoUniversidad();
+            drawLogoOng();
+            drawLogoBionegociosWhite();
+        };
+    </script>
+</body>
+</html>
