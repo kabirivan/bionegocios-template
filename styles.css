@@ -432,3 +432,782 @@ h3 {
     page-break-inside: avoid;
   }
 }
+
+/* Pilares Estratégicos - Sección Impactante */
+.pilares-section {
+  background: 
+    linear-gradient(135deg, #f8fffe 0%, #e8f5f0 100%),
+    radial-gradient(circle at 20% 80%, rgba(0,122,51,0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(0,85,140,0.03) 0%, transparent 50%);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Elementos decorativos de fondo fijos */
+.pilares-section::before {
+  content: '';
+  position: absolute;
+  top: -30%;
+  right: -15%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0,122,51,0.08) 0%, transparent 60%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.pilares-section::after {
+  content: '';
+  position: absolute;
+  bottom: -20%;
+  left: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(0,85,140,0.06) 0%, transparent 60%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+/* Header de la sección */
+.pilares-header {
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 1;
+}
+
+.section-overline {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #007A33;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #2C3E50;
+  text-align: center;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  font-family: var(--font-serif);
+}
+
+.title-highlight {
+  color: #007A33;
+  position: relative;
+}
+
+.title-accent {
+  color: #00558C;
+}
+
+.section-description {
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.section-description p {
+  font-size: 1.2rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+.section-divider {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #007A33, #00558C, #D4A574);
+  margin: 40px auto;
+  border-radius: 2px;
+}
+
+/* Grid de pilares */
+.pilares-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Cards de pilares */
+.pilar-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 
+    0 8px 25px rgba(0,0,0,0.08),
+    0 2px 8px rgba(0,0,0,0.04);
+  border-top: 5px solid var(--pilar-color);
+  position: relative;
+  height: 100%;
+  min-height: 420px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.pilar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    0 15px 35px rgba(0,0,0,0.12),
+    0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Header de cada pilar */
+.pilar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.pilar-number {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--pilar-color);
+  line-height: 1;
+}
+
+.pilar-badge {
+  background: var(--pilar-color-light);
+  color: var(--pilar-color);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Contenedor de íconos */
+.pilar-icon-container {
+  text-align: center;
+  margin: 25px 0;
+  position: relative;
+}
+
+.pilar-icon-bg {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--pilar-color-light);
+  margin: 0 auto;
+  position: relative;
+}
+
+.pilar-icon {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--pilar-color);
+}
+
+/* Contenido principal */
+.pilar-content {
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.pilar-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #2C3E50;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.pilar-subtitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--pilar-color);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.pilar-description {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Estadísticas */
+.pilar-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.02);
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.stat-item {
+  text-align: center;
+  flex: 1;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--pilar-color);
+  display: block;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 5px;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 40px;
+  background: #ddd;
+  margin: 0 20px;
+}
+
+/* Beneficios */
+.pilar-benefits {
+  margin: 20px 0;
+  flex-grow: 1;
+}
+
+.pilar-benefits h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 12px;
+}
+
+.pilar-benefits ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pilar-benefits li {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 8px;
+  padding-left: 0;
+}
+
+/* Botones de acción */
+.pilar-action {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.btn-pilar {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-sostenibilidad {
+  background: #007A33;
+  color: white;
+}
+
+.btn-sostenibilidad:hover {
+  background: #005a26;
+  transform: translateY(-2px);
+}
+
+.btn-innovacion {
+  background: #00558C;
+  color: white;
+}
+
+.btn-innovacion:hover {
+  background: #003d63;
+  transform: translateY(-2px);
+}
+
+.btn-mercados {
+  background: #D4A574;
+  color: white;
+}
+
+.btn-mercados:hover {
+  background: #b8915f;
+  transform: translateY(-2px);
+}
+
+
+/* Variables CSS para colores de pilares */
+.pilar-sostenibilidad {
+  --pilar-color: #007A33;
+  --pilar-color-light: rgba(0,122,51,0.15);
+}
+
+.pilar-innovacion {
+  --pilar-color: #00558C;
+  --pilar-color-light: rgba(0,85,140,0.15);
+}
+
+.pilar-mercados {
+  --pilar-color: #D4A574;
+  --pilar-color-light: rgba(212,165,116,0.15);
+}
+
+/* ========================================
+   SECCIÓN DEL PROYECTO - DISEÑO IMPACTANTE
+   ======================================== */
+
+.proyecto-section {
+  background: 
+    linear-gradient(135deg, #f8fffe 0%, #e8f5f0 100%),
+    radial-gradient(circle at 20% 80%, rgba(0,122,51,0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(0,85,140,0.03) 0%, transparent 50%);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Elementos decorativos de fondo */
+.proyecto-section::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(0,122,51,0.08) 0%, transparent 60%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.proyecto-section::after {
+  content: '';
+  position: absolute;
+  bottom: -15%;
+  left: -8%;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(0,85,140,0.06) 0%, transparent 60%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+/* Header de la sección */
+.proyecto-header {
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 1;
+}
+
+.proyecto-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #007A33, #005a26);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+
+.proyecto-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #2C3E50;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.title-highlight {
+  background: linear-gradient(135deg, #007A33, #00558C);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.proyecto-subtitle {
+  font-size: 1.3rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Contenido principal */
+.proyecto-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Información del proyecto */
+.proyecto-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.info-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  border-left: 5px solid #007A33;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.info-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #007A33, #00558C);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.info-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.info-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2C3E50;
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* Estadísticas impactantes */
+.proyecto-stats {
+  margin-bottom: 80px;
+}
+
+.stats-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.stats-header h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2C3E50;
+  margin-bottom: 15px;
+}
+
+.stats-header p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--stat-color);
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.stat-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--stat-color-light);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: var(--stat-color);
+}
+
+.stat-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.stat-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--stat-color);
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 8px;
+}
+
+.stat-description {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Colores de las estadísticas */
+.stat-primary {
+  --stat-color: #007A33;
+  --stat-color-light: rgba(0,122,51,0.15);
+}
+
+.stat-secondary {
+  --stat-color: #00558C;
+  --stat-color-light: rgba(0,85,140,0.15);
+}
+
+.stat-accent {
+  --stat-color: #D4A574;
+  --stat-color-light: rgba(212,165,116,0.15);
+}
+
+.stat-success {
+  --stat-color: #8B5CF6;
+  --stat-color-light: rgba(139,92,246,0.15);
+}
+
+/* Call to Action */
+.proyecto-cta {
+  background: linear-gradient(135deg, #007A33, #00558C);
+  border-radius: 25px;
+  padding: 60px 40px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.proyecto-cta::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%);
+  border-radius: 50%;
+}
+
+.cta-content h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  padding: 15px 30px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.btn-primary {
+  background: white;
+  color: #007A33;
+}
+
+.btn-primary:hover {
+  background: #f8f9fa;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #007A33;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design para Proyecto */
+@media (max-width: 1024px) {
+  .proyecto-title {
+    font-size: 3rem;
+  }
+  
+  .proyecto-info {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+}
+
+@media (max-width: 768px) {
+  .proyecto-section {
+    padding: 60px 0;
+  }
+  
+  .proyecto-title {
+    font-size: 2.5rem;
+  }
+  
+  .proyecto-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .info-card {
+    padding: 30px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+  }
+}
+
+/* Responsive Design para Pilares */
+@media (max-width: 1024px) {
+  .pilares-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .pilar-card {
+    min-height: 380px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .pilar-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .pilares-section {
+    padding: 60px 0;
+  }
+  
+  .section-title {
+    font-size: 2.5rem;
+  }
+  
+  .pilares-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .pilar-card {
+    min-height: 350px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .pilar-number {
+    font-size: 2.5rem;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    max-width: 300px;
+  }
+}

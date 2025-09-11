@@ -87,18 +87,9 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Carrusel simplificado para mockup
+    // Proyectos fijos - sin carrusel
     function initProjectsCarousel() {
-        const prevBtn = document.getElementById('prev-btn');
-        const nextBtn = document.getElementById('next-btn');
-        
-        if (prevBtn) prevBtn.addEventListener('click', function() {
-            console.log('Botón anterior clickeado (mockup)');
-        });
-        
-        if (nextBtn) nextBtn.addEventListener('click', function() {
-            console.log('Botón siguiente clickeado (mockup)');
-        });
+        console.log('Proyectos fijos cargados (sin carrusel)');
     }
 
     function initGalleryModal() {
