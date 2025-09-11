@@ -538,15 +538,15 @@ h3 {
 /* Cards de pilares */
 .pilar-card {
   background: white;
-  border-radius: 20px;
-  padding: 30px;
+  border-radius: 16px;
+  padding: 25px;
   box-shadow: 
-    0 8px 25px rgba(0,0,0,0.08),
-    0 2px 8px rgba(0,0,0,0.04);
-  border-top: 5px solid var(--pilar-color);
+    0 6px 20px rgba(0,0,0,0.06),
+    0 2px 6px rgba(0,0,0,0.03);
+  border-top: 4px solid var(--pilar-color);
   position: relative;
   height: 100%;
-  min-height: 420px;
+  min-height: 360px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   display: flex;
   flex-direction: column;
@@ -564,11 +564,11 @@ h3 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
 }
 
 .pilar-number {
-  font-size: 3rem;
+  font-size: 2.5rem;
   font-weight: 800;
   color: var(--pilar-color);
   line-height: 1;
@@ -577,9 +577,9 @@ h3 {
 .pilar-badge {
   background: var(--pilar-color-light);
   color: var(--pilar-color);
-  padding: 6px 12px;
-  border-radius: 20px;
-  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 0.7rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
@@ -588,13 +588,13 @@ h3 {
 /* Contenedor de íconos */
 .pilar-icon-container {
   text-align: center;
-  margin: 25px 0;
+  margin: 20px 0;
   position: relative;
 }
 
 .pilar-icon-bg {
-  width: 100px;
-  height: 100px;
+  width: 80px;
+  height: 80px;
   border-radius: 50%;
   background: var(--pilar-color-light);
   margin: 0 auto;
@@ -602,8 +602,8 @@ h3 {
 }
 
 .pilar-icon {
-  width: 50px;
-  height: 50px;
+  width: 40px;
+  height: 40px;
   position: absolute;
   top: 50%;
   left: 50%;
@@ -613,31 +613,31 @@ h3 {
 
 /* Contenido principal */
 .pilar-content {
-  margin-bottom: 20px;
+  margin-bottom: 15px;
   flex-grow: 1;
 }
 
 .pilar-title {
-  font-size: 1.8rem;
+  font-size: 1.5rem;
   font-weight: 800;
   color: #2C3E50;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   letter-spacing: 1px;
 }
 
 .pilar-subtitle {
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--pilar-color);
-  margin-bottom: 15px;
+  margin-bottom: 12px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .pilar-description {
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: #666;
-  line-height: 1.6;
+  line-height: 1.5;
   margin-bottom: 0;
 }
 
@@ -647,9 +647,9 @@ h3 {
   justify-content: space-between;
   align-items: center;
   background: rgba(0,0,0,0.02);
-  padding: 15px;
-  border-radius: 12px;
-  margin: 20px 0;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 15px 0;
 }
 
 .stat-item {
@@ -658,7 +658,7 @@ h3 {
 }
 
 .stat-number {
-  font-size: 2.5rem;
+  font-size: 1.8rem;
   font-weight: 800;
   color: var(--pilar-color);
   display: block;
@@ -666,31 +666,31 @@ h3 {
 }
 
 .stat-label {
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   color: #666;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  margin-top: 5px;
+  margin-top: 4px;
 }
 
 .stat-divider {
   width: 1px;
-  height: 40px;
+  height: 30px;
   background: #ddd;
-  margin: 0 20px;
+  margin: 0 15px;
 }
 
 /* Beneficios */
 .pilar-benefits {
-  margin: 20px 0;
+  margin: 15px 0;
   flex-grow: 1;
 }
 
 .pilar-benefits h5 {
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: #2C3E50;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .pilar-benefits ul {
@@ -700,25 +700,25 @@ h3 {
 }
 
 .pilar-benefits li {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: #666;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   padding-left: 0;
 }
 
 /* Botones de acción */
 .pilar-action {
   margin-top: auto;
-  padding-top: 20px;
+  padding-top: 15px;
 }
 
 .btn-pilar {
   width: 100%;
-  padding: 12px 20px;
+  padding: 10px 16px;
   border: none;
-  border-radius: 8px;
+  border-radius: 6px;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   cursor: pointer;
   transition: all 0.3s ease;
   text-transform: uppercase;
@@ -770,6 +770,138 @@ h3 {
 .pilar-mercados {
   --pilar-color: #D4A574;
   --pilar-color-light: rgba(212,165,116,0.15);
+}
+
+/* ========================================
+   TIPOGRAFÍA ESTANDARIZADA - TÍTULOS Y SUBTÍTULOS
+   ======================================== */
+
+/* Títulos principales de sección */
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #2C3E50;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.section-title-highlight {
+  background: linear-gradient(135deg, #007A33, #00558C);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Subtítulos de sección */
+.section-subtitle {
+  font-size: 1.3rem;
+  color: #666;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+/* Títulos secundarios */
+.section-subheading {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2C3E50;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Descripción de sección */
+.section-description {
+  font-size: 1.2rem;
+  color: #666;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* Badge de sección */
+.section-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #007A33, #005a26);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+
+/* Títulos en fondos oscuros */
+.registro-section .section-title {
+  color: white;
+}
+
+.registro-section .section-title-highlight {
+  background: linear-gradient(135deg, #ffffff, #e2e8f0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.registro-section .section-subtitle {
+  color: #e2e8f0;
+}
+
+/* Título extendido para sección de registro */
+.registro-section .section-title {
+  font-size: 2.8rem;
+  letter-spacing: 0.8px;
+  word-spacing: 0.2em;
+  max-width: 800px;
+  margin: 0 auto 20px;
+}
+
+/* Responsive para tipografía */
+@media (max-width: 1024px) {
+  .section-title {
+    font-size: 3rem;
+  }
+  
+  .section-subheading {
+    font-size: 2.2rem;
+  }
+  
+  .registro-section .section-title {
+    font-size: 2.4rem;
+    letter-spacing: 0.6px;
+    word-spacing: 0.15em;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+  }
+  
+  .section-subheading {
+    font-size: 2rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .section-description {
+    font-size: 1.1rem;
+  }
+  
+  .registro-section .section-title {
+    font-size: 2rem;
+    letter-spacing: 0.4px;
+    word-spacing: 0.1em;
+    max-width: 100%;
+  }
 }
 
 /* ========================================
@@ -1005,7 +1137,7 @@ h3 {
   line-height: 1.4;
 }
 
-/* Colores de las estadísticas */
+/* Colores de las estadísticas - Paleta Institucional */
 .stat-primary {
   --stat-color: #007A33;
   --stat-color-light: rgba(0,122,51,0.15);
@@ -1101,6 +1233,39 @@ h3 {
   transform: translateY(-2px);
 }
 
+/* ========================================
+   SECCIÓN DE REGISTRO - ESTILO CTA
+   ======================================== */
+
+.registro-section {
+  background: linear-gradient(135deg, #007A33, #00558C);
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.registro-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%);
+  border-radius: 50%;
+}
+
+.registro-section::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -15%;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 60%);
+  border-radius: 50%;
+}
+
 /* Responsive Design para Proyecto */
 @media (max-width: 1024px) {
   .proyecto-title {
@@ -1151,6 +1316,13 @@ h3 {
   }
 }
 
+/* Responsive Design para Registro */
+@media (max-width: 768px) {
+  .registro-section {
+    padding: 60px 0;
+  }
+}
+
 /* Responsive Design para Pilares */
 @media (max-width: 1024px) {
   .pilares-grid {
@@ -1159,8 +1331,8 @@ h3 {
   }
   
   .pilar-card {
-    min-height: 380px;
-    padding: 25px;
+    min-height: 320px;
+    padding: 20px;
     display: flex;
     flex-direction: column;
   }
@@ -1187,18 +1359,18 @@ h3 {
   }
   
   .pilar-card {
-    min-height: 350px;
-    padding: 20px;
+    min-height: 300px;
+    padding: 18px;
     display: flex;
     flex-direction: column;
   }
   
   .pilar-number {
-    font-size: 2.5rem;
+    font-size: 2rem;
   }
   
   .stat-number {
-    font-size: 2rem;
+    font-size: 1.5rem;
   }
   
   .cta-buttons {
