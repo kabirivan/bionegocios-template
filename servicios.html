@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Bionegocios Ecuador</title>
+    <meta name="description" content="Conoce los incentivos, normativas y servicios disponibles para el desarrollo de bionegocios en Ecuador">
+    <meta name="keywords" content="incentivos, normativa, financiamiento, capacitación, certificación, bionegocios">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html" class="flex items-center">
+                            <img src="assets/images/be-logo.png" alt="Bionegocios Ecuador" class="h-10 w-auto mr-3">
+                            <span class="font-serif text-xl font-bold text-gray-900">Bionegocios Ecuador</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="index.html" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Inicio</a>
+                        <a href="index.html#proyecto" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">El Proyecto</a>
+                        <a href="servicios.html" class="nav-link text-green-600 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors font-semibold">Servicios</a>
+                        <a href="eventos.html" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Eventos</a>
+                        <a href="index.html#proyectos" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Proyectos</a>
+                        <a href="index.html#registro" class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors">
+                            <i class="fas fa-user-plus mr-2"></i>Registro
+                        </a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button type="button" class="mobile-menu-button text-gray-700 hover:text-green-600 focus:outline-none focus:text-green-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden mobile-menu hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Inicio</a>
+                <a href="index.html#proyecto" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">El Proyecto</a>
+                <a href="servicios.html" class="block px-3 py-2 text-base font-medium text-green-600 hover:text-green-700 font-semibold">Servicios</a>
+                <a href="eventos.html" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Eventos</a>
+                <a href="index.html#proyectos" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600">Proyectos</a>
+                <a href="index.html#registro" class="block px-3 py-2 text-base font-medium bg-green-600 text-white rounded-lg mx-3 text-center">
+                    <i class="fas fa-user-plus mr-2"></i>Registro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-gradient-to-r from-green-600 to-green-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="font-serif text-4xl md:text-5xl font-bold text-white mb-6">
+                Servicios para Bionegocios
+            </h1>
+            <p class="text-xl text-green-100 max-w-3xl mx-auto">
+                Accede a incentivos, financiamiento, capacitación y conoce el marco normativo que rige el desarrollo de bionegocios en Ecuador
+            </p>
+        </div>
+    </section>
+
+    <!-- Incentivos -->
+    <section id="incentivos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-gray-900 mb-4">Incentivos para Bionegocios</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Accede a una amplia gama de incentivos diseñados para impulsar el desarrollo de tu bioemprendimiento
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-xl border border-green-200">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-dollar-sign text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-gray-900 mb-4 text-center">Financiamiento</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Líneas de crédito especializadas hasta $50,000</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Subsidios para certificación orgánica (80%)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Fondos no reembolsables para I+D</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-600 mr-2 mt-1"></i>
+                            <span>Microcréditos con tasas preferenciales</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl border border-blue-200">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-graduation-cap text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-gray-900 mb-4 text-center">Capacitación</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-blue-600 mr-2 mt-1"></i>
+                            <span>Talleres técnicos especializados gratuitos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-blue-600 mr-2 mt-1"></i>
+                            <span>Mentoría empresarial personalizada</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-blue-600 mr-2 mt-1"></i>
+                            <span>Programas de formación continua</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-blue-600 mr-2 mt-1"></i>
+                            <span>Capacitación en mercados internacionales</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-yellow-50 to-yellow-100 p-8 rounded-xl border border-yellow-200">
+                    <div class="w-16 h-16 bg-yellow-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-certificate text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-gray-900 mb-4 text-center">Certificación</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-600 mr-2 mt-1"></i>
+                            <span>Certificación orgánica (subsidio 80%)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-600 mr-2 mt-1"></i>
+                            <span>Certificación de sostenibilidad</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-600 mr-2 mt-1"></i>
+                            <span>Marcas de calidad ecuatorianas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-600 mr-2 mt-1"></i>
+                            <span>Certificación de comercio justo</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="index.html#registro" class="inline-flex items-center bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-lg">
+                    <i class="fas fa-rocket mr-2"></i>Conoce todos los incentivos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Normativa -->
+    <section id="normativa" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-gray-900 mb-4">Marco Normativo</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Conoce las normativas y regulaciones que rigen el desarrollo de bionegocios en Ecuador
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-book text-white text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-gray-900">Normativas Generales</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-file-alt text-green-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Ley de Biodiversidad</span>
+                                <p class="text-sm text-gray-600">Marco legal para el uso sostenible de la biodiversidad ecuatoriana</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-file-alt text-green-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Código Orgánico del Ambiente</span>
+                                <p class="text-sm text-gray-600">Regulaciones ambientales para actividades productivas</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-file-alt text-green-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Reglamento de Bionegocios</span>
+                                <p class="text-sm text-gray-600">Especificaciones técnicas para bioemprendimientos</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-file-alt text-green-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Ley de Economía Popular y Solidaria</span>
+                                <p class="text-sm text-gray-600">Marco para emprendimientos comunitarios</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-clipboard-check text-white text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-gray-900">Procedimientos</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-list-ol text-blue-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Registro Nacional de Actividades</span>
+                                <p class="text-sm text-gray-600">Proceso de inscripción de actividades de bionegocios</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-list-ol text-blue-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Evaluación de Impacto Ambiental</span>
+                                <p class="text-sm text-gray-600">Criterios para evaluación ambiental de proyectos</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-list-ol text-blue-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Certificación</span>
+                                <p class="text-sm text-gray-600">Proceso de obtención de certificaciones</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-list-ol text-blue-600 mr-3 mt-1"></i>
+                            <div>
+                                <span class="font-semibold text-gray-900">Autorización de Uso de Biodiversidad</span>
+                                <p class="text-sm text-gray-600">Permisos para uso de recursos naturales</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-lg">
+                    <i class="fas fa-download mr-2"></i>Descargar normativas completas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="assets/images/be-logo-white.png" alt="Bionegocios Ecuador" class="h-16 w-auto mr-3">
+                        <span class="font-serif text-xl font-bold">Bionegocios Ecuador</span>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">
+                        Impulsando el desarrollo de bioemprendimientos sostenibles en Ecuador a través de financiamiento, capacitación y certificación.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html#registro" class="text-gray-300 hover:text-white transition-colors">Registro Nacional</a></li>
+                        <li><a href="index.html#proyecto" class="text-gray-300 hover:text-white transition-colors">El Proyecto</a></li>
+                        <li><a href="index.html#pilares" class="text-gray-300 hover:text-white transition-colors">Pilares Estratégicos</a></li>
+                        <li><a href="servicios.html" class="text-gray-300 hover:text-white transition-colors">Servicios</a></li>
+                        <li><a href="eventos.html" class="text-gray-300 hover:text-white transition-colors">Eventos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Recursos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Guías de Usuario</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Manuales Técnicos</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Sistema de Biodiversidad</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Base de Datos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Contacto</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Quito, Ecuador</p>
+                        <p><i class="fas fa-phone mr-2"></i>+593 2 234-5678</p>
+                        <p><i class="fas fa-envelope mr-2"></i>info@bionegocios.ec</p>
+                        <p><i class="fas fa-clock mr-2"></i>Lun - Vie: 8:00 - 17:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2025 Bionegocios Ecuador. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
