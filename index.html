@@ -77,8 +77,9 @@
 
     <!-- Hero Section -->
     <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-br from-green-600 via-green-700 to-blue-800"></div>
-        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('assets/images/hero.png');"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-green-600/70 via-green-700/70 to-blue-800/70"></div>
+        <div class="absolute inset-0 bg-black/30"></div>
         <div class="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
             <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
                 Impulsando el desarrollo de <span class="text-green-400">bioemprendimientos</span> sostenibles en Ecuador
@@ -225,7 +226,7 @@
     </section>
 
     <!-- Pilares Estratégicos -->
-    <section id="pilares" class="pilares-section">
+    <section id="pilares" class="pilares-section bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <!-- Header de la sección -->
             <div class="pilares-header">
@@ -250,12 +251,13 @@
                     </div>
                     
                     <div class="pilar-icon-container">
-                        <div class="pilar-icon-bg"></div>
-                        <svg class="pilar-icon" viewBox="0 0 50 50" fill="none">
-                            <rect x="10" y="10" width="30" height="30" rx="5" stroke="currentColor" stroke-width="2" fill="none"/>
-                            <path d="M20 20L30 30M30 20L20 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <circle cx="25" cy="25" r="3" fill="currentColor"/>
-                        </svg>
+                        <div class="pilar-icon-bg">
+                            <svg class="pilar-icon" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2"/>
+                                <path d="M9 9h6v6H9z" fill="currentColor"/>
+                                <path d="M12 3v6M12 15v6M3 12h6M15 12h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
                     </div>
                     
                     <div class="pilar-content">
@@ -267,17 +269,6 @@
                         </p>
                     </div>
                     
-                    <div class="pilar-stats">
-                        <div class="stat-item">
-                            <span class="stat-number">3</span>
-                            <span class="stat-label">Grupos de Trabajo</span>
-                        </div>
-                        <div class="stat-divider"></div>
-                        <div class="stat-item">
-                            <span class="stat-number">MAATE</span>
-                            <span class="stat-label">Liderazgo</span>
-                        </div>
-                    </div>
                     
                     <div class="pilar-benefits">
                         <h5>Áreas de Trabajo:</h5>
@@ -303,13 +294,13 @@
                     </div>
                     
                     <div class="pilar-icon-container">
-                        <div class="pilar-icon-bg"></div>
-                        <svg class="pilar-icon" viewBox="0 0 50 50" fill="none">
-                            <circle cx="25" cy="25" r="20" stroke="currentColor" stroke-width="2" fill="none"/>
-                            <path d="M15 25H35M25 15V35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <circle cx="25" cy="25" r="3" fill="currentColor"/>
-                            <path d="M20 20L30 30M30 20L20 30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
+                        <div class="pilar-icon-bg">
+                            <svg class="pilar-icon" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
                     </div>
                     
                     <div class="pilar-content">
@@ -321,17 +312,6 @@
                         </p>
                     </div>
                     
-                    <div class="pilar-stats">
-                        <div class="stat-item">
-                            <span class="stat-number">3</span>
-                            <span class="stat-label">Modalidades</span>
-                        </div>
-                        <div class="stat-divider"></div>
-                        <div class="stat-item">
-                            <span class="stat-number">GEF</span>
-                            <span class="stat-label">Recursos</span>
-                        </div>
-                    </div>
                     
                     <div class="pilar-benefits">
                         <h5>Modalidades de Apoyo:</h5>
@@ -357,13 +337,14 @@
                     </div>
                     
                     <div class="pilar-icon-container">
-                        <div class="pilar-icon-bg"></div>
-                        <svg class="pilar-icon" viewBox="0 0 50 50" fill="none">
-                            <circle cx="25" cy="25" r="20" stroke="currentColor" stroke-width="2" fill="none"/>
-                            <path d="M15 25C15 20 20 15 25 15C30 15 35 20 35 25C35 30 30 35 25 35C20 35 15 30 15 25Z" stroke="currentColor" stroke-width="2" fill="none"/>
-                            <path d="M25 10V15M25 35V40M10 25H15M35 25H40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M20 20L30 30M30 20L20 30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
+                        <div class="pilar-icon-bg">
+                            <svg class="pilar-icon" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                                <path d="M9 9l6 6M15 9l-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
                     </div>
                     
                     <div class="pilar-content">
@@ -375,17 +356,6 @@
                         </p>
                     </div>
                     
-                    <div class="pilar-stats">
-                        <div class="stat-item">
-                            <span class="stat-number">4</span>
-                            <span class="stat-label">Empresas Piloto</span>
-                        </div>
-                        <div class="stat-divider"></div>
-                        <div class="stat-item">
-                            <span class="stat-number">Heifer</span>
-                            <span class="stat-label">Ejecutor</span>
-                        </div>
-                    </div>
                     
                     <div class="pilar-benefits">
                         <h5>Áreas de Intervención:</h5>
@@ -406,6 +376,7 @@
 
         </div>
     </section>
+
 
     <!-- Noticias y Eventos Destacados -->
     <section id="noticias" class="py-20 bg-gray-50">
@@ -575,7 +546,7 @@
     </section>
 
     <!-- Aliados Estratégicos -->
-    <section id="aliados" class="py-20 bg-white">
+    <section id="aliados" class="py-20 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="section-subheading">Aliados Estratégicos</h2>
