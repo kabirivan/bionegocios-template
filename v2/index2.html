@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plataforma oficial para el registro y desarrollo de bioemprendimientos sostenibles en Ecuador">
+    <meta name="keywords" content="bionegocios, sostenibilidad, Ecuador, emprendimiento, biodiversidad">
+    <title>Bionegocios Ecuador - Transforma el Futuro (v3.1)</title>
+    
+    <!-- Tailwind CSS (Opcional) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS v3.1 -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-inter">
+    <!-- Navigation v3 -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-lg z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#inicio"><img src="../assets/images/be-logo.png" alt="Bionegocios Ecuador" class="h-12 w-auto"></a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#proyecto" class="nav-link-v3">El Ecosistema</a>
+                    <a href="#pilares" class="nav-link-v3">Beneficios</a>
+                    <a href="#proyectos" class="nav-link-v3">Casos de Éxito</a>
+                    <a href="#noticias" class="nav-link-v3">Noticias</a>
+                    <a href="#registro" class="btn-nav-v3"><i class="fas fa-rocket mr-2"></i>Únete Ahora</a>
+                </div>
+                 <div class="md:hidden">
+                    <button type="button" class="mobile-menu-button"><i class="fas fa-bars text-2xl"></i></button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden mobile-menu hidden bg-white shadow-lg p-4">
+            <a href="#proyecto" class="mobile-nav-link-v3">El Ecosistema</a>
+            <a href="#pilares" class="mobile-nav-link-v3">Beneficios</a>
+            <a href="#proyectos" class="mobile-nav-link-v3">Casos de Éxito</a>
+            <a href="#noticias" class="mobile-nav-link-v3">Noticias</a>
+            <a href="#registro" class="block w-full text-center bg-green-600 text-white px-6 py-3 rounded-lg font-medium mt-2">Únete Ahora</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section v3 -->
+    <section id="inicio" class="hero-v3">
+        <div class="hero-overlay-v3"></div>
+        <div class="hero-bg-image-v3" style="background-image: url('../assets/images/hero2.png');"></div>
+        <div class="hero-particles-v3"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="hero-content-v3">
+                <!-- Columna Izquierda - Contenido -->
+                <div class="hero-left-v3">
+                    <h1 class="hero-title-v3">
+                        Transforma tu idea en un 
+                        <span class="highlight-text-v3">Bionegocio de Impacto</span>
+                    </h1>
+                    <p class="hero-subtitle-v3">
+                        Conectamos tu emprendimiento con los recursos, el financiamiento y el mercado que necesitas para crecer de forma sostenible.
+                    </p>
+                    <div class="hero-buttons-v3">
+                        <a href="#registro" class="btn-hero-primary-v3">
+                            <i class="fas fa-rocket mr-3"></i>
+                            ¡Registra tu Emprendimiento!
+                        </a>
+                        <a href="#proyecto" class="btn-hero-secondary-v3">
+                            <i class="fas fa-play mr-2"></i>
+                            Conoce Más
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Columna Derecha - Estadísticas -->
+                <div class="hero-right-v3">
+                    <div class="hero-stats-container-v3">
+                        <h3 class="stats-title-v3">Transformando Ecuador</h3>
+                        <p class="stats-subtitle-v3">Nuestro impacto real en números</p>
+                        <div class="hero-stats-v3">
+                            <div class="stat-item-v3">
+                                <div class="stat-icon-v3"><i class="fas fa-users"></i></div>
+                                <div class="stat-content-v3">
+                                    <div class="stat-number-v3">2,500+</div>
+                                    <div class="stat-label-v3">Emprendedores Registrados</div>
+                                    <div class="stat-description-v3">Comunidad activa de bioemprendedores</div>
+                                </div>
+                            </div>
+                            <div class="stat-item-v3">
+                                <div class="stat-icon-v3"><i class="fas fa-dollar-sign"></i></div>
+                                <div class="stat-content-v3">
+                                    <div class="stat-number-v3">$15M</div>
+                                    <div class="stat-label-v3">En Financiamiento Movilizado</div>
+                                    <div class="stat-description-v3">Fondos destinados a bionegocios sostenibles</div>
+                                </div>
+                            </div>
+                            <div class="stat-item-v3">
+                                <div class="stat-icon-v3"><i class="fas fa-chart-line"></i></div>
+                                <div class="stat-content-v3">
+                                    <div class="stat-number-v3">85%</div>
+                                    <div class="stat-label-v3">Tasa de Éxito</div>
+                                    <div class="stat-description-v3">Emprendimientos que logran sostenibilidad</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Proyecto / Ecosistema v3 -->
+    <section id="proyecto" class="ecosystem-section-v3 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="ecosystem-content-v3">
+                <div class="ecosystem-text-v3">
+                    <div class="ecosystem-badge-v3">
+                        <i class="fas fa-seedling mr-2"></i>
+                        Un Ecosistema de Oportunidades
+                    </div>
+                    <h2 class="ecosystem-title-v3">
+                        Más que un proyecto, somos el 
+                        <span class="ecosystem-highlight-v3">impulso que tu negocio necesita</span>
+                    </h2>
+                    <p class="ecosystem-description-v3">
+                        Bionegocios Ecuador, una iniciativa del <strong>MAATE</strong> y <strong>Heifer Ecuador</strong> con fondos del <strong>GEF</strong>, está diseñada para eliminar las barreras que enfrentan los emprendedores como tú. Creamos las condiciones ideales para que los negocios basados en la biodiversidad nativa no solo sobrevivan, sino que prosperen.
+                    </p>
+                    
+                    <div class="ecosystem-features-v3">
+                        <div class="feature-item-v3">
+                            <div class="feature-icon-v3">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="feature-content-v3">
+                                <h4>Colaboración Estratégica</h4>
+                                <p>Conectamos emprendedores con instituciones clave</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item-v3">
+                            <div class="feature-icon-v3">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="feature-content-v3">
+                                <h4>Crecimiento Sostenible</h4>
+                                <p>Modelos de negocio probados y escalables</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item-v3">
+                            <div class="feature-icon-v3">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="feature-content-v3">
+                                <h4>Biodiversidad Nativa</h4>
+                                <p>Valorizamos los recursos naturales de Ecuador</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ecosystem-visual-v3">
+                    <div class="ecosystem-image-wrapper-v3">
+                        <img src="../assets/images/whoweare.png" alt="Emprendedores colaborando" class="ecosystem-image-v3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Pilares / Beneficios v3 (con Tabs) -->
+    <section id="pilares" class="section-v3 bg-verde-sutil">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="section-badge-v3">Tus Beneficios</span>
+            <h2 class="section-title-v3">Accede a las herramientas para <span class="highlight-text-v3">escalar tu impacto</span></h2>
+            <p class="section-subtitle-v3">Descubre cómo podemos impulsar tu emprendimiento hacia el éxito sostenible</p>
+            <div class="tabs-container-v3">
+                <div class="tab-buttons-v3">
+                    <button class="tab-button-v3 active" data-tab="1"><i class="fas fa-landmark mr-2"></i>Condiciones Clave</button>
+                    <button class="tab-button-v3" data-tab="2"><i class="fas fa-coins mr-2"></i>Financiamiento</button>
+                    <button class="tab-button-v3" data-tab="3"><i class="fas fa-flask mr-2"></i>Proyectos Demostrativos</button>
+                </div>
+                <div class="tab-content-v3">
+                    <div class="tab-pane-v3 active" id="tab-1">
+                        <h3>Normativas y Colaboración a tu Favor</h3><p>Simplificamos procesos y creamos un entorno favorable.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i>Nuevas normativas para el uso sostenible de la biodiversidad.</li>
+                            <li><i class="fas fa-check"></i>Acceso a una red de contactos interinstitucional clave.</li>
+                            <li><i class="fas fa-check"></i>Asesoría para navegar el entorno regulatorio.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane-v3" id="tab-2">
+                         <h3>El Capital que Necesitas para Crecer</h3><p>Te conectamos con financiamiento diseñado para bionegocios.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i>Oportunidades de acceso a Capital Semilla.</li>
+                            <li><i class="fas fa-check"></i>Líneas de crédito con condiciones preferenciales.</li>
+                            <li><i class="fas fa-check"></i>Asistencia técnica para presentar tu negocio a inversores.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane-v3" id="tab-3">
+                        <h3>Aprende de Casos de Éxito Reales</h3><p>Forma parte de un modelo de aprendizaje práctico y validado.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i>Colabora con empresas piloto y aprende de su experiencia.</li>
+                            <li><i class="fas fa-check"></i>Implementa modelos de negocio probados y replicables.</li>
+                            <li><i class="fas fa-check"></i>Recibe transferencia de conocimiento y metodologías.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Destacados v3 -->
+    <section id="proyectos" class="section-v3 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                 <span class="section-badge-v3">Casos de Éxito</span>
+                <h2 class="section-title-v3">Emprendedores que ya están <span class="highlight-text-v3">transformando Ecuador</span></h2>
+                <p class="section-subtitle-v3">Conoce las historias de éxito de quienes ya están construyendo un futuro sostenible</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card-v3"><img src="../assets/images/project-3.jpg" class="project-image-v3"><div class="project-overlay-v3"><h3>Cacao Fino de Aroma</h3><p>Cadena de valor sostenible en la Amazonía.</p></div></div>
+                <div class="project-card-v3"><img src="../assets/images/project-1.png" class="project-image-v3"><div class="project-overlay-v3"><h3>Ecoturismo Comunitario</h3><p>Conservación y turismo responsable.</p></div></div>
+                <div class="project-card-v3"><img src="../assets/images/project-2.png" class="project-image-v3"><div class="project-overlay-v3"><h3>Derivados de la Uvilla</h3><p>Productos innovadores de frutos andinos.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Noticias y Eventos v3 -->
+    <section id="noticias" class="section-v3 bg-verde-sutil">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="section-badge-v3">Pulso del Ecosistema</span>
+                <h2 class="section-title-v3">Mantente a la <span class="highlight-text-v3">vanguardia</span></h2>
+                <p class="section-subtitle-v3">Últimas noticias, eventos y oportunidades del mundo de los bionegocios</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <article class="news-card-v3">
+                    <img src="../assets/images/news-1.png" alt="Noticia 1" class="news-image-v3">
+                    <div class="news-content-v3">
+                        <span class="news-tag-v3 bg-green-100 text-green-800">Noticia</span>
+                        <h3 class="news-title-v3">Actualización del Acuerdo Ministerial de especies nativas</h3>
+                        <p class="news-date-v3">15 Dic, 2024</p>
+                    </div>
+                </article>
+                <article class="news-card-v3">
+                    <img src="../assets/images/news-2.png" alt="Evento 1" class="news-image-v3">
+                    <div class="news-content-v3">
+                        <span class="news-tag-v3 bg-blue-100 text-blue-800">Evento</span>
+                        <h3 class="news-title-v3">Convocatoria para nuevos bioemprendimientos 2025</h3>
+                        <p class="news-date-v3">10 Dic, 2024</p>
+                    </div>
+                </article>
+                <article class="news-card-v3">
+                    <img src="../assets/images/news-3.png" alt="Evento 2" class="news-image-v3">
+                    <div class="news-content-v3">
+                        <span class="news-tag-v3 bg-purple-100 text-purple-800">Evento</span>
+                        <h3 class="news-title-v3">Feria de Bionegocios Amazónicos en Quito</h3>
+                        <p class="news-date-v3">5 Dic, 2024</p>
+                    </div>
+                </article>
+                <article class="news-card-v3">
+                    <img src="../assets/images/news-4.png" alt="Capacitación" class="news-image-v3">
+                    <div class="news-content-v3">
+                        <span class="news-tag-v3 bg-orange-100 text-orange-800">Capacitación</span>
+                        <h3 class="news-title-v3">Taller gratuito sobre certificación orgánica para productos</h3>
+                        <p class="news-date-v3">1 Dic, 2024</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Final v3 -->
+    <section id="registro" class="cta-section-v3">
+        <div class="cta-background-v3">
+            <div class="cta-pattern-v3"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="cta-header-v3">
+                <h2 class="cta-title-v3">
+                    ¿Listo para llevar tu <span class="cta-highlight-v3">bioemprendimiento</span> 
+                    <br>al siguiente nivel?
+                </h2>
+                <p class="cta-subtitle-v3">
+                    Al registrarte, no solo cumples un requisito. 
+                    <strong>Abres la puerta a un mundo de oportunidades.</strong>
+                </p>
+            </div>
+
+
+            <div class="benefits-grid-v3">
+                <div class="benefit-card-v3">
+                    <div class="benefit-icon-container-v3">
+                        <i class="fas fa-coins benefit-icon-v3"></i>
+                    </div>
+                    <h4>Acceso a Financiamiento</h4>
+                    <p>Conéctate con inversores y líneas de crédito especializadas para hacer crecer tu negocio.</p>
+                </div>
+                
+                <div class="benefit-card-v3">
+                    <div class="benefit-icon-container-v3">
+                        <i class="fas fa-chalkboard-teacher benefit-icon-v3"></i>
+                    </div>
+                    <h4>Capacitación Gratuita</h4>
+                    <p>Mejora tus habilidades con talleres y asesoría de expertos en bionegocios.</p>
+                </div>
+                
+                <div class="benefit-card-v3">
+                    <div class="benefit-icon-container-v3">
+                        <i class="fas fa-globe-americas benefit-icon-v3"></i>
+                    </div>
+                    <h4>Nuevos Mercados</h4>
+                    <p>Expande tu alcance a nivel nacional e internacional con nuestra red de contactos.</p>
+                </div>
+            </div>
+
+
+            <div class="cta-buttons-v3">
+                <a href="#" class="btn-cta-primary-v3">
+                    <i class="fas fa-rocket mr-3"></i>
+                    ¡QUIERO REGISTRARME AHORA!
+                    <span class="btn-subtitle-v3">Es gratis y toma solo 2 minutos</span>
+                </a>
+            </div>
+
+            <div class="cta-guarantee-v3">
+                <i class="fas fa-shield-alt mr-2"></i>
+                <span>Garantía de satisfacción 100% • Sin compromisos • Datos seguros</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aliados Estratégicos v3 -->
+    <section id="aliados" class="sponsors-section-v3 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-center text-gray-500 font-semibold text-lg mb-12">Con la confianza y el respaldo de instituciones líderes</h3>
+            </div>
+            
+            <div class="sponsors-logos-v3">
+                <img src="../assets/images/sponsor-1.png" alt="MAATE" class="sponsor-logo-simple-v3">
+                <img src="../assets/images/sponsor-2.png" alt="Heifer Ecuador" class="sponsor-logo-simple-v3">
+                <img src="../assets/images/sponsor-3.png" alt="GEF" class="sponsor-logo-simple-v3">
+                <img src="../assets/images/sponsor-4.png" alt="CAF" class="sponsor-logo-simple-v3">
+                <img src="../assets/images/sponsor-5.png" alt="Aliado Estratégico" class="sponsor-logo-simple-v3">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer v3 -->
+    <footer class="footer-v3">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="md:col-span-1">
+                    <img src="../assets/images/be-logo-white.png" alt="Bionegocios Ecuador" class="h-16 w-auto mb-4">
+                    <p class="text-gray-400 mb-6 text-sm">Impulsando el futuro sostenible de Ecuador a través de la biodiversidad.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-link-v3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link-v3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link-v3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link-v3"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="footer-title-v3">Enlaces Rápidos</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#proyecto" class="footer-link-v3">El Ecosistema</a></li>
+                        <li><a href="#pilares" class="footer-link-v3">Beneficios</a></li>
+                        <li><a href="#proyectos" class="footer-link-v3">Casos de Éxito</a></li>
+                        <li><a href="#registro" class="footer-link-v3">Registro Nacional</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title-v3">Recursos</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="footer-link-v3">Guías Descargables</a></li>
+                        <li><a href="#" class="footer-link-v3">Normativas Vigentes</a></li>
+                        <li><a href="#" class="footer-link-v3">Agenda de Capacitaciones</a></li>
+                        <li><a href="#" class="footer-link-v3">Opciones de Financiamiento</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title-v3">Contacto</h3>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start"><i class="fas fa-map-marker-alt text-green-400 mt-1 mr-3 w-4"></i><span>Av. Amazonas 300, Quito, Ecuador</span></li>
+                        <li class="flex items-start"><i class="fas fa-phone text-green-400 mt-1 mr-3 w-4"></i><span>+593 2 398-7600</span></li>
+                        <li class="flex items-start"><i class="fas fa-envelope text-green-400 mt-1 mr-3 w-4"></i><span>info@bionegocios.ec</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center md:text-left">
+                <p class="text-gray-400 text-sm">&copy; 2024 Bionegocios Ecuador. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        mobileMenuButton.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // Script para Tabs
+        const tabButtons = document.querySelectorAll('.tab-button-v3');
+        const tabPanes = document.querySelectorAll('.tab-pane-v3');
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                tabPanes.forEach(pane => pane.classList.remove('active'));
+                button.classList.add('active');
+                const tabId = button.getAttribute('data-tab');
+                document.getElementById('tab-' + tabId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
