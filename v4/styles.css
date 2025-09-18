@@ -1,0 +1,647 @@
+/* Variables CSS personalizadas - Basado en la imagen */
+:root {
+  /* Colores principales de la nueva paleta */
+  --primary: #03441A;           /* Verde oscuro principal */
+  --primary-dark: #022A11;      /* Verde más oscuro para hover */
+  --primary-light: rgba(3, 68, 26, 0.1); /* Verde claro para fondos */
+  
+  --secondary: #174267;         /* Azul oscuro secundario */
+  --secondary-dark: #0F2A47;    /* Azul más oscuro para hover */
+  --secondary-light: rgba(23, 66, 103, 0.1); /* Azul claro para fondos */
+  
+  --accent-lime: #B8BF0C;       /* Verde lima para acentos */
+  --accent-lime-dark: #9BA00A;  /* Verde lima más oscuro */
+  --accent-lime-light: rgba(184, 191, 12, 0.1); /* Verde lima claro */
+  
+  --header-footer: #6c6d6f;      /* Color para header y footer */
+  --header-footer-dark: #5a5b5d; /* Versión más oscura para hover */
+  
+  --complementary: #98B8D6;     /* Azul claro complementario */
+  --complementary-dark: #7BA3C7; /* Azul claro más oscuro */
+  --complementary-light: rgba(152, 184, 214, 0.1); /* Azul claro para fondos */
+  
+  --accent-purple: #6C66F;      /* Púrpura para acentos */
+  --accent-purple-dark: #5A55D1; /* Púrpura más oscuro */
+  --accent-purple-light: rgba(108, 102, 240, 0.1); /* Púrpura claro */
+  
+  --accent-orange: #C1531B;     /* Naranja para destacados */
+  --accent-orange-dark: #A04416; /* Naranja más oscuro */
+  --accent-orange-light: rgba(193, 83, 27, 0.1); /* Naranja claro */
+  
+  /* Colores neutros */
+  --gray-900: #1a202c;
+  --gray-800: #2d3748;
+  --gray-700: #4a5568;
+  --gray-600: #718096;
+  --gray-500: #a0aec0;
+  --gray-400: #cbd5e0;
+  --gray-300: #e2e8f0;
+  --gray-200: #edf2f7;
+  --gray-100: #f7fafc;
+  --white: #ffffff;
+  
+  /* Tipografía */
+  --font-poppins: 'Poppins', sans-serif;
+  
+  /* Espaciado */
+  --section-padding: 80px;
+  --card-radius: 8px;
+  --transition: all 0.3s ease;
+}
+
+/* Configuración base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-poppins);
+  line-height: 1.6;
+  color: var(--gray-800);
+  overflow-x: hidden;
+}
+
+/* Tipografía */
+.font-poppins {
+  font-family: var(--font-poppins);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-poppins);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Navegación - Fondo con nuevo color */
+nav {
+  background-color: #6c6d6f !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav a {
+  color: white !important;
+  transition: var(--transition);
+}
+
+nav a:hover {
+  color: var(--accent-lime) !important;
+}
+
+/* Efectos hover para header */
+nav:hover {
+  background-color: #5a5b5d !important;
+}
+
+/* Botón de registro en nav - Verde lima */
+nav .bg-primary {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+nav .bg-primary:hover {
+  background-color: var(--primary-dark) !important;
+}
+
+/* Hero Section - Sin degradados, solo overlay oscuro */
+#inicio {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+#inicio .absolute.inset-0 {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Títulos en hero - Blanco como en la imagen */
+#inicio h1 {
+  color: white !important;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+#inicio .text-accent-lime {
+  color: var(--accent-lime) !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+#inicio p {
+  color: #e2e8f0 !important;
+}
+
+/* Botones en hero - Verde lima y blanco */
+#inicio .bg-accent-lime {
+  background-color: var(--accent-lime) !important;
+  color: white !important;
+  font-weight: 800;
+  font-size: 1.25rem;
+  padding: 1.5rem 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+#inicio .bg-accent-lime:hover {
+  background-color: var(--accent-lime-dark) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(184, 191, 12, 0.4);
+}
+
+#inicio .bg-secondary {
+  background-color: var(--secondary) !important;
+  color: white !important;
+  font-weight: 700;
+  font-size: 1.125rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+#inicio .bg-secondary:hover {
+  background-color: var(--secondary-dark) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(23, 66, 103, 0.4);
+}
+
+#inicio .border-white {
+  border-color: white !important;
+  color: white !important;
+}
+
+#inicio .border-white:hover {
+  background-color: white !important;
+  color: var(--gray-900) !important;
+}
+
+/* Sección "Construyendo el futuro" - Fondo blanco */
+#que-hacemos {
+  background-color: white !important;
+}
+
+#que-hacemos h2 {
+  color: var(--gray-900) !important;
+}
+
+#que-hacemos .text-accent-lime {
+  color: var(--accent-lime) !important;
+}
+
+#que-hacemos p {
+  color: var(--gray-700) !important;
+}
+
+/* Video placeholder - Con color de acento */
+#que-hacemos .bg-gray-200 {
+  background-color: var(--complementary-light) !important;
+  border: 2px solid var(--complementary);
+}
+
+#que-hacemos .bg-accent-lime {
+  background-color: #B8BF0C !important;
+}
+
+/* Sección de resultados - Fondo blanco */
+.py-20.bg-gray-50 {
+  background-color: white !important;
+}
+
+.py-20.bg-gray-50 h2 {
+  color: var(--gray-900) !important;
+}
+
+.py-20.bg-gray-50 .text-accent-lime {
+  color: var(--accent-lime) !important;
+}
+
+.py-20.bg-gray-50 .text-5xl {
+  color: var(--accent-lime) !important;
+  font-weight: 900;
+}
+
+.py-20.bg-gray-50 .bg-gray-800 {
+  background-color: var(--gray-800) !important;
+  color: white !important;
+  font-weight: 600;
+}
+
+/* Sección de registro - Fondo amarillo como en la imagen */
+#registro {
+  background-color: var(--accent-lime) !important;
+}
+
+#registro h2 {
+  color: var(--gray-900) !important;
+  font-weight: 700;
+}
+
+#registro p {
+  color: var(--gray-700) !important;
+}
+
+#registro .bg-white {
+  background-color: white !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#registro .text-primary {
+  color: var(--primary) !important;
+}
+
+#registro .text-gray-900 {
+  color: var(--gray-900) !important;
+}
+
+#registro .bg-orange-500 {
+  background-color: var(--accent-orange) !important;
+  color: white !important;
+}
+
+#registro .bg-orange-500:hover {
+  background-color: var(--accent-orange-dark) !important;
+}
+
+/* Sección de eventos - Fondo blanco */
+#eventos {
+  background-color: white !important;
+}
+
+#eventos h2 {
+  color: var(--gray-900) !important;
+}
+
+#eventos .text-accent-lime {
+  color: var(--accent-lime) !important;
+}
+
+#eventos .border-gray-900 {
+  border-color: var(--gray-900) !important;
+  color: var(--gray-900) !important;
+}
+
+#eventos .border-gray-900:hover {
+  background-color: var(--gray-900) !important;
+  color: white !important;
+}
+
+/* Cards de eventos - Overlay oscuro */
+#eventos .bg-black {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+#eventos .text-white {
+  color: white !important;
+  font-weight: 700;
+}
+
+/* Sección de noticias - Fondo blanco */
+#noticias {
+  background-color: white !important;
+}
+
+#noticias h2 {
+  color: var(--gray-900) !important;
+}
+
+#noticias .text-accent-lime {
+  color: var(--accent-lime) !important;
+}
+
+#noticias .bg-accent-lime {
+  background-color: var(--accent-lime) !important;
+  color: white !important;
+}
+
+#noticias .bg-accent-lime:hover {
+  background-color: var(--accent-lime-dark) !important;
+}
+
+#noticias .bg-white {
+  background-color: white !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#noticias h3 {
+  color: var(--gray-900) !important;
+}
+
+#noticias p {
+  color: var(--gray-600) !important;
+}
+
+/* Aliados estratégicos - Fondo blanco */
+.py-20.bg-white {
+  background-color: white !important;
+}
+
+.py-20.bg-white h2 {
+  color: var(--gray-900) !important;
+}
+
+/* Footer - Fondo con nuevo color */
+footer {
+  background-color: #6c6d6f !important;
+}
+
+footer h3 {
+  color: white !important;
+}
+
+footer a {
+  color: #cbd5e0 !important;
+}
+
+footer a:hover {
+  color: white !important;
+}
+
+footer .text-accent-lime {
+  color: var(--accent-lime) !important;
+}
+
+footer .text-gray-300 {
+  color: #cbd5e0 !important;
+}
+
+footer .text-gray-400 {
+  color: #a0aec0 !important;
+}
+
+footer .border-gray-800 {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Efectos hover para footer */
+footer:hover {
+  background-color: #5a5b5d !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+  
+  .section {
+    padding: 60px 0;
+  }
+  
+  .grid-responsive {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  .section {
+    padding: 40px 0;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Utilidades adicionales */
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Efectos hover */
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Transiciones suaves */
+.transition-colors {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Focus states para accesibilidad */
+*:focus {
+  outline: 2px solid var(--accent-lime);
+  outline-offset: 2px;
+}
+
+/* Estados de hover para botones */
+button:hover, a:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+/* Mobile menu */
+.mobile-menu {
+  background-color: var(--gray-900) !important;
+}
+
+.mobile-menu a {
+  color: white !important;
+}
+
+.mobile-menu a:hover {
+  color: var(--accent-lime) !important;
+}
+
+.mobile-menu .bg-primary {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Imágenes responsivas */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Cards con sombra sutil */
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Clases personalizadas para los colores específicos */
+.bg-primary {
+  background-color: var(--primary) !important;
+}
+
+.bg-secondary {
+  background-color: var(--secondary) !important;
+}
+
+.bg-accent-lime {
+  background-color: #B8BF0C !important;
+}
+
+.text-primary {
+  color: var(--primary) !important;
+}
+
+.text-secondary {
+  color: var(--secondary) !important;
+}
+
+.text-accent-lime {
+  color: var(--accent-lime) !important;
+}
+
+.border-primary {
+  border-color: var(--primary) !important;
+}
+
+.border-secondary {
+  border-color: var(--secondary) !important;
+}
+
+.border-accent-lime {
+  border-color: var(--accent-lime) !important;
+}
+
+.border-l-4 {
+  border-left-width: 4px;
+}
+
+/* Aplicar colores a elementos específicos */
+.bg-primary:hover {
+  background-color: var(--primary-dark) !important;
+}
+
+.bg-secondary:hover {
+  background-color: var(--secondary-dark) !important;
+}
+
+.bg-accent-lime:hover {
+  background-color: var(--accent-lime-dark) !important;
+}
+
+/* Actualizar secciones para usar fondos blancos con acentos de color */
+.py-20.bg-gray-50 h2 {
+  color: var(--gray-900) !important;
+}
+
+.py-20.bg-gray-50 .text-accent-lime {
+  color: var(--accent-lime) !important;
+}
+
+.py-20.bg-gray-50 .text-5xl {
+  color: var(--accent-lime) !important;
+  font-weight: 900;
+}
+
+/* Cards de noticias con bordes de color */
+#noticias .bg-white {
+  background-color: white !important;
+  border: 2px solid var(--gray-200);
+  transition: border-color 0.3s ease;
+}
+
+#noticias .bg-white:hover {
+  border-color: var(--accent-lime);
+  box-shadow: 0 4px 12px rgba(184, 191, 12, 0.15);
+}
+
+/* Sección de eventos con acentos de color */
+#eventos .bg-white {
+  background-color: white !important;
+}
+
+/* Botones con los colores específicos */
+.btn-primary-custom {
+  background-color: var(--primary) !important;
+  color: white !important;
+  border: 2px solid var(--primary) !important;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+.btn-secondary-custom {
+  background-color: var(--secondary) !important;
+  color: white !important;
+  border: 2px solid var(--secondary) !important;
+}
+
+.btn-secondary-custom:hover {
+  background-color: var(--secondary-dark) !important;
+  border-color: var(--secondary-dark) !important;
+}
+
+.btn-accent-custom {
+  background-color: var(--accent-lime) !important;
+  color: var(--gray-900) !important;
+  border: 2px solid var(--accent-lime) !important;
+}
+
+.btn-accent-custom:hover {
+  background-color: var(--accent-lime-dark) !important;
+  border-color: var(--accent-lime-dark) !important;
+}
+
+/* Botones de Call to Action - Verde lima con texto blanco */
+.bg-accent-lime {
+  background-color: #B8BF0C !important;
+  color: white !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.bg-accent-lime:hover {
+  background-color: #9BA00A !important;
+  color: white !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(184, 191, 12, 0.3);
+}
